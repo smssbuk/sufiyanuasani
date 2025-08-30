@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sufiyanu Alh Sani - Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --primary:#1976d2;
+  --secondary:#0ea57e;
+  --bg:#f0f3f8;
+  --text:#1f2937;
+  --card:#fff;
+  --shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  padding:20px;
+  flex-wrap:wrap;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+header img{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  border:3px solid white;
+  object-fit:cover;
+  box-shadow:var(--shadow);
+  float: left;
+ 
+}
+header .intro{
+  max-width:500px;
+}
+header .intro h1{
+  font-size:1.8rem;
+  font-weight:700;
+}
+header .intro p{
+  font-size:1rem;
+}
+header .roles{
+  font-size:0.9rem;
+  font-style:italic;
+  color:#e8f8ff;
+  margin-top:6px;
+}
+
+/* SLIDER */
+.slider{
+  position:relative;
+  width:100%;
+  max-width:950px;
+  margin:15px auto;
+  overflow:hidden;
+  border-radius:20px;
+  box-shadow:var(--shadow);
+}
+.slides{
+  display:flex;
+  transition:transform 0.5s ease-in-out;
+}
+.slides img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+.prev,.next{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(0,0,0,0.4);
+  color:white;
+  padding:14px;
+  cursor:pointer;
+  border:none;
+  border-radius:50%;
+  font-size:18px;
+  z-index:10;
+}
+.prev{left:12px}
+.next{right:12px}
+
+/* ABOUT */
+.about{
+  max-width:950px;
+  margin:20px auto;
+  background:var(--card);
+  padding:18px;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.about h2{
+  font-size:1.6rem;
+  color:var(--primary);
+  margin-bottom:10px;
+}
+.about p{
+  font-size:0.95rem;
+  margin-bottom:8px;
+}
+
+/* INFO CARDS */
+.info{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+  margin:20px auto;
+  max-width:950px;
+  padding:0 12px;
+}
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:14px;
+  text-align:center;
+  box-shadow:var(--shadow);
+  transition:transform 0.3s ease;
+}
+.card:hover{
+  transform:translateY(-5px);
+}
+.card i{
+  font-size:30px;
+  color:var(--secondary);
+  margin-bottom:10px;
+}
+.card h3{
+  font-size:1.05rem;
+  margin-bottom:6px;
+}
+.card p{
+  font-size:0.9rem;
+}
+
+/* FOOTER */
+footer{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  text-align:center;
+  padding:12px;
+  margin-top:15px;
+  font-size:14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:600px){
+  header{
+    flex-direction:column;
+    text-align:center;
+  }
+  header img{
+    width:90px;
+    height:90px;
+  }
+  header .intro h1{
+    font-size:1.4rem;
+  }
+  .slides img{
+    height:190px;
+  }
+  .card{
+    padding:14px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="bg.png" style="float:left; margin-right:10px;">
+  <div class="intro">
+    <h1  style ="text-align:left;">Sufiyanu Alh Sani</h1>
+    <p>Computer Science Student | Zamfara State College of Education Maru</p>
+    <div class="roles">
+      SDG Advocate | Campus Director (Hult Prize) | Customer Care Rep | Tech Expert
+    </div>
+  </div>
+</header>
+
+<!-- SLIDER -->
+<div class="slider">
+  <div class="slides">
+    <img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+    <img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+    <img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+    <img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+	<img src="bg.png" alt="My Photo">
+    <img src="bg.png" alt="My Photo">
+  </div>
+  <button class="prev"><i class="fas fa-chevron-left"></i></button>
+  <button class="next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About Me</h2>
+  <p><strong>Address:</strong> Maru, Zamfara State, Nigeria</p>
+  <p><strong>University of Study:</strong> Zamfara State College of Education Maru</p>
+  <p><strong>Career Goal:</strong> Become a top Software Developer and Tech Entrepreneur</p>
+</section>
+
+<!-- INFO CARDS -->
+<div class="info">
+  <div class="card">
+    <i class="fas fa-laptop-code"></i>
+    <h3>Programming Skills</h3>
+    <p>HTML, CSS, JavaScript, PHP, MySQL</p>
+  </div>
+  <div class="card">
+    <i class="fas fa-briefcase"></i>
+    <h3>Projects</h3>
+    <p>Web apps, student portal, e-learning systems</p>
+  </div>
+  <div class="card">
+    <i class="fas fa-globe"></i>
+    <h3>SDG Roles</h3>
+    <p>SDG Advocate, Campus Director Hult Prize, Customer Care Rep</p>
+  </div>
+  <div class="card">
+    <i class="fas fa-user-tie"></i>
+    <h3>Career Interests</h3>
+    <p>Tech Consulting, Leadership, Customer Service</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  &copy; 2025 Sufiyanu Alh Sani | All Rights Reserved
+</footer>
+
+<!-- SCRIPT -->
+<script>
+const slides = document.querySelector('.slides');
+const images = document.querySelectorAll('.slides img');
+const prevBtn = document.querySelector('.prev');
+const nextBtn = document.querySelector('.next');
+let index = 0;
+
+function showSlide(i){
+  index = (i + images.length) % images.length;
+  slides.style.transform = `translateX(${-index * 100}%)`;
+}
+
+nextBtn.addEventListener('click', () => showSlide(index + 1));
+prevBtn.addEventListener('click', () => showSlide(index - 1));
+setInterval(() => showSlide(index + 1), 4000);
+</script>
+
+</body>
+</html>
